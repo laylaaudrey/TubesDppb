@@ -1,0 +1,22 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class SosReport extends Model
+{
+    protected $fillable = [
+        'user_id',
+        'lat',
+        'lng',
+        'address',
+        'status',
+        'admin_note'
+    ];
+
+    public function user()
+    {
+        return $this->belongsTo(User::class);
+    }
+}
